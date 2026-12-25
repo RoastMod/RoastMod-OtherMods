@@ -151,8 +151,7 @@
     const resultsContainer = document.getElementById('results');
     const loading = document.querySelector('.loading');
 
-    Object.values(Mods).forEach(mod => {
-      if (!mod.link) return; // Skip if no link
+
 
       const url = new URL(mod.link);
       const favicon = `${url.origin}/favicon.ico`;
